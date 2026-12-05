@@ -2,45 +2,33 @@ SEVENSEERS CONSULTING — HOW TO EDIT THIS SITE
 =============================================
 
 Files:
-  index.html     — the main website
-  article1-3.html — the three articles
-  privacy.html   — the privacy page
-  sevenseers-logo.png, assets/ — logo, founder portrait, share image.
-                   KEEP these next to the HTML files or images break.
+  index.html    — the whole website
+  privacy.html  — the privacy page
+  assets/       — logo + hero image. KEEP THIS FOLDER next to the
+                  two HTML files or the logo will not appear.
 
-Live at https://sevenseers.com/ (files sit in public_html on the
-hosting account). No database, no login, no build step. Open a file
-in any plain-text editor, change the words, save, re-upload.
-Search for "EDIT:" to find every editable spot.
+No database, no login, no build step. Open a file in any plain-text
+editor (Notepad, TextEdit in plain-text mode), change the words,
+save, re-upload. Search for "EDIT:" to find every editable spot.
 
 
->>> STILL WAITING ON PHANIRAJ — 4 THINGS (hidden on the live site) <<<
----------------------------------------------------------------------
-These are switched off with the word  hidden  in index.html. To show
-one again after it is confirmed, delete that word (and the yellow
-"[Placeholder ...]" note) — search for the text below.
+>>> BEFORE THE SITE GOES LIVE — 3 THINGS <<<
+--------------------------------------------
+1. ADD A PHOTOGRAPH OF PHANIRAJ.
+   This is the biggest gap. Two places:
+   - Hero: replace assets/hero-placeholder.png with a real photo,
+     keep the same filename. Landscape, 1200x900 or bigger.
+   - Founder section: search index.html for "portrait-slot" and
+     follow the comment there to swap in a headshot.
 
-1. ABB WEEK-BY-WEEK. Search "week-by-week". The Week 1-4 ledger is
-   shown but was drafted from the known one-month close. Confirm
-   each line, then delete the hidden placeholder note.
+2. FIX THE MANDATES. The two roles listed are FAKE PLACEHOLDERS
+   pointing at example.com. Replace with real roles or delete the
+   whole section (see instructions in the file).
 
-2. ABB REFEREE QUOTE. Search class="testimonial". The whole quote
-   block is hidden. Only un-hide it with a real sentence the
-   referee has given written permission to use.
-
-3. REFEREE ROLES. Search "referee roles". Confirm the roles listed
-   under "Who the work has been for", then delete the hidden note.
-
-4. CURRENT MANDATES. The whole "Roles open now" section and its
-   menu link are hidden: the two roles were placeholders. When there
-   are real live roles, edit them (see section 1 below), delete
-   the word  hidden  from <section id="mandates" ...>, and restore
-   the commented-out "Mandates" menu link near the top.
-
-Also confirm the ABB and Bloom Energy figures (1 month, 1 CV,
-Rs 65 L vs Rs 2 cr, 10+ placed) and that both clients are happy to
-be named. A sharper portrait photo would help: search index.html
-for "PLACEHOLDER — using existing low-res photo".
+3. CHECK THE CASE STUDY NUMBERS. The ABB and Bloom Energy figures
+   (1 month, 1 CV, Rs 65 L vs Rs 2 cr, 10+ placed) are the most
+   persuasive content on the site. Confirm every number is right,
+   and that both clients are comfortable being named.
 
 
 1. CURRENT MANDATES (list of live roles)
